@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papa's Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- *************************marioma project**************************** -->
+
+  <!-- 🟥 الهيدر -->
+<header class="main-header py-3 px-4 d-flex align-items-center justify-content-between">
+  <div class="logo text-white fw-bold fs-3">Papa's 🍕</div>
+
+    <!-- زر الــ3 شرط -->
+ <div class="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+  <nav class="nav-links d-flex gap-4">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="cart.html" class="nav-link">Cart</a>
+    <a href="admin.html" class="nav-link">Admin</a>
+  </nav>
+
+ 
+  <div class="icons d-flex align-items-center gap-3">
+    <div class="cart position-relative">
+      <i class="fas fa-shopping-cart fs-4 text-white"></i>
+      <span class="cart-count position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">0</span>
+    </div>
+    <i class="fab fa-whatsapp fs-4 text-white whatsapp-btn"></i>
+    <i class="fab fa-facebook fs-4 text-white facebook-btn"></i>
+  </div>
+</header>
+
+  <!-- 🟦 Slider -->
+  <section id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="image/image1.jpg" class="d-block w-100" alt="Pizza">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>-20% Off Pizza</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="image/burger7.webp" class="d-block w-100" alt="Burger">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>-15% Off Burgers</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="image/pasta6.webp" class="d-block w-100" alt="Pasta">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>-10% Off Pasta</h5>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </section>
+
+  <!-- 🟨 قسم الأصناف -->
+  <section class="categories container text-center py-5">
+    <h2 class="fw-bold mb-4 text-dark"> Special Dishes🍽</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/image2.jpg" class="img-fluid rounded mb-3" alt="Pizza">
+          <h4>pizza</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/burger2.jpg" class="img-fluid rounded mb-3" alt="Burger">
+          <h4>Burger</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/basta4.jpg" class="img-fluid rounded mb-3" alt="Pasta">
+          <h4>pasta</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/vegitarian3.jpg" class="img-fluid rounded mb-3" alt="Pasta">
+          <h4>vegitarian</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/كابكيك2.jpg" class="img-fluid rounded mb-3" alt="Pasta">
+          <h4>dessert</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-card p-3 shadow-sm rounded bg-white">
+          <img src="image/drink7tea.jpg" class="img-fluid rounded mb-3" alt="Pasta">
+          <h4>drink</h4>
+          <a href="menu.html" class="btn btn-warning mt-2">View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🟩 الفوتر -->
+  <footer class="main-footer text-center py-3">
+    <p class="mb-0 text-white">📞 تواصل معنا على واتساب: <strong>01012345678</strong></p>
+    <p class="mb-0 text-white">© 2025 Papa’s Restaurant — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

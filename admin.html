@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papa's Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ✅ الهيدر -->
+<!-- ====== Header ====== -->
+<header class="main-header py-3 px-4 d-flex align-items-center justify-content-between">
+  <div class="logo text-white fw-bold fs-3">Papa's 🍕</div>
+
+  <nav class="nav-links d-flex gap-4">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="menu.html" class="nav-link">Menu</a>
+    <a href="cart.html" class="nav-link">Cart</a>
+    <a href="admin.html" class="nav-link">Admin</a>
+  </nav>
+
+  <div class="icons d-flex align-items-center gap-3">
+    <div class="cart position-relative">
+      <i class="fas fa-shopping-cart fs-4 text-white"></i>
+      <span class="cart-count position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">0</span>
+    </div>
+    <i class="fab fa-whatsapp fs-4 text-white whatsapp-btn"></i>
+    <i class="fab fa-facebook fs-4 text-white facebook-btn"></i>
+  </div>
+</header>
+
+
+  <!-- ✅ المحتوى -->
+  <div class="container py-5">
+    <h2 class="mb-4 text-center"> menu management</h2>
+
+    <!-- Form -->
+    <form id="itemForm" class="mb-4">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <input type="text" id="name" class="form-control" placeholder="اسم الصنف" required>
+        </div>
+        <div class="col-md-2">
+          <input type="number" id="price" class="form-control" placeholder="السعر" required>
+        </div>
+        <div class="col-md-3">
+          <input type="text" id="image" class="form-control" placeholder="رابط الصورة" required>
+        </div>
+        <div class="col-md-3">
+          <input type="text" id="category" class="form-control" placeholder="التصنيف" required>
+        </div>
+        <div class="col-12">
+          <textarea id="description" class="form-control" placeholder="الوصف" rows="2"></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-success mt-3">إضافة صنف جديد</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- Table -->
+    <table class="table table-bordered text-center align-middle">
+      <thead class="table-dark">
+        <tr>
+          <th>الصورة</th>
+          <th>الاسم</th>
+          <th>السعر</th>
+          <th>التصنيف</th>
+          <th>الوصف</th>
+          <th>الإجراءات</th>
+        </tr>
+      </thead>
+      <tbody id="itemsTable"></tbody>
+    </table>
+  </div>
+
+  <!-- ====== Footer ====== -->
+<footer class="main-footer text-center py-3">
+  <p class="mb-0 text-white">📞 تواصل معنا على واتساب: <strong>01012345678</strong></p>
+  <p class="mb-0 text-white">© 2025 Papa’s Restaurant — جميع الحقوق محفوظة</p>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

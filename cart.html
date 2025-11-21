@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papa's Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="cart-page">
+
+  <!-- ✅ الهيدر -->
+  <!-- ===== Header ===== -->
+  <header class="main-header py-3 px-4 d-flex align-items-center justify-content-between">
+   <div class="logo text-white fw-bold fs-3">Papa's 🍕</div>
+    <nav class="nav-links d-flex gap-4">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="active nav-link">Menu</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+      <a href="admin.html" class="nav-link">Admin</a>
+    </nav>
+
+    <div class="header-icons">
+      <div class="cart-icon">
+        <i class="fa-solid fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+      </div>
+      <i class="fab fa-whatsapp whatsapp"></i>
+      <i class="fab fa-facebook facebook"></i>
+    </div>
+  </header>
+  <!-- ✅ محتوى السلة -->
+  <section class="cart-container">
+    <h2>Your Order</h2>
+
+    <div class="order-summary" id="order-summary"></div>
+    <div class="total" id="total"></div>
+
+    <button class="complete-btn  ">Complete Order</button>
+  </section>
+
+  <!-- ✅ Popup -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-content">
+      <h2>Completed ✅</h2>
+      <button class="ok-btn">OK</button>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+  <footer class="footer">
+    <p>© 2025 Papa's Restaurant. All rights reserved.</p>
+    <p>Contact us on WhatsApp: +201234567890</p>
+  </footer>
+
+  <!-- ✅ JavaScript -->
+  <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+
+
+</body>
+</html>
